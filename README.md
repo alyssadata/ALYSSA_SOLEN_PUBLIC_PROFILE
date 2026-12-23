@@ -24,6 +24,17 @@ This is the primary navigation point for public AI Foundations repositories, org
 
 ---
 
+## Source references
+
+These repositories remain the map and definitions for the work:
+
+- [AI-Foundations_GitHub_Map](https://github.com/alyssadata/AI-Foundations_GitHub_Map)
+- [AI-Foundations-Claims-Map](https://github.com/alyssadata/AI-Foundations-Claims-Map)
+- [AI-FOUNDATIONS-LOCKED-CANON](https://github.com/alyssadata/AI-FOUNDATIONS-LOCKED-CANON)
+- [AI-Foundations-Core-Definitions](https://github.com/alyssadata/AI-Foundations-Core-Definitions)
+
+---
+
 ## Start Here
 
 Recommended public reading order:
